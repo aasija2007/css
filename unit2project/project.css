@@ -1,0 +1,131 @@
+/* Smooth scrolling */
+.darkmode {
+    background-color: #222 !important;
+    color: #7a09ec !important;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* Main container look */
+body {
+    background: linear-gradient(to bottom, #fff0f5, #ffe6f2);
+}
+
+/* Navigation bar enhancement */
+center a {
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+center a:hover {
+    background: deeppink;
+    color: white;
+}
+
+/* Section spacing */
+h2 {
+    margin-top: 30px;
+}
+
+/* Welcome text highlight */
+h2 + p {
+    background: #ffffff;
+    padding: 15px;
+    border-left: 6px solid deeppink;
+    border-radius: 8px;
+    width: 70%;
+}
+
+/* Services as cards */
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+ul li {
+    background: #ffe6f2;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 8px 15px rgba(255,105,180,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+ul li:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(255,105,180,0.5);
+}
+
+/* Gallery glow effect */
+img {
+    border: 4px solid #ffc0cb;
+}
+
+img:hover {
+    box-shadow: 0 0 25px deeppink;
+}
+
+/* Contact section styling */
+h2[style], h2 font {
+    text-shadow: 1px 1px 5px pink;
+}
+
+/* Form alignment center */
+form {
+    margin: auto;
+}
+
+/* Input focus effect */
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid deeppink;
+    box-shadow: 0 0 10px pink;
+}
+
+/* Button animation */
+input[type="submit"] {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(128,0,128,0.4);
+}
+
+/* Footer glow */
+center p b {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255,105,180,0.4);
+}
+
+/* Horizontal line styling */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, pink, deeppink, pink);
+    margin: 30px 0;
+}
+
+/* Small animation for headings */
+h2 {
+    animation: fadeSlide 1.2s ease;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
